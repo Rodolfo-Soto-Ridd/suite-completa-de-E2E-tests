@@ -1,0 +1,128 @@
+{
+  "validUser": {
+    "username": "testuser",
+    "email": "test@example.com",
+    "password": "Test123!"
+  },
+  "invalidUsers": [
+    {
+      "description": "Email inválido",
+      "email": "invalid-email",
+      "password": "Test123!"
+    },
+    {
+      "description": "Contraseña débil",
+      "email": "test@example.com",
+      "password": "123"
+    },
+    {
+      "description": "Campos vacíos",
+      "email": "",
+      "password": ""
+    }
+  ],
+  "todos": [
+    {
+      "id": 1,
+      "title": "Comprar leche",
+      "completed": false,
+      "createdAt": "2024-01-01T10:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "title": "Revisar código",
+      "completed": true,
+      "createdAt": "2024-01-01T11:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Completar documentación",
+      "completed": false,
+      "createdAt": "2024-01-01T12:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "title": "Llamar al cliente",
+      "completed": false,
+      "createdAt": "2024-01-01T13:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "title": "Preparar presentación",
+      "completed": true,
+      "createdAt": "2024-01-01T14:00:00.000Z"
+    }
+  ],
+  "categories": [
+    "Personal",
+    "Trabajo",
+    "Hogar",
+    "Compras",
+    "Salud"
+  ],
+  "priorities": [
+    "Baja",
+    "Media",
+    "Alta",
+    "Urgente"
+  ],
+  "testScenarios": {
+    "bulkTodos": [
+      "Tarea 1 - Reunión de equipo",
+      "Tarea 2 - Enviar reporte mensual",
+      "Tarea 3 - Actualizar documentación",
+      "Tarea 4 - Revisar pull requests",
+      "Tarea 5 - Planificar sprint",
+      "Tarea 6 - Code review",
+      "Tarea 7 - Escribir tests unitarios",
+      "Tarea 8 - Refactorizar código legacy",
+      "Tarea 9 - Configurar CI/CD",
+      "Tarea 10 - Optimizar queries"
+    ],
+    "specialCharacters": [
+      "Todo con émojis 🎉✨",
+      "Todo con números 123456",
+      "Todo con símbolos @#$%",
+      "Todo muy largo que excede el límite normal de caracteres para verificar el comportamiento del sistema",
+      "Todo con\nnueva línea",
+      "Todo con    espacios    múltiples"
+    ],
+    "filterScenarios": [
+      {
+        "title": "Active todo 1",
+        "completed": false
+      },
+      {
+        "title": "Active todo 2",
+        "completed": false
+      },
+      {
+        "title": "Completed todo 1",
+        "completed": true
+      },
+      {
+        "title": "Completed todo 2",
+        "completed": true
+      },
+      {
+        "title": "Active todo 3",
+        "completed": false
+      }
+    ]
+  },
+  "errorMessages": {
+    "invalidEmail": "Por favor ingrese un email válido",
+    "weakPassword": "La contraseña debe tener al menos 8 caracteres",
+    "emptyTodo": "El título de la tarea no puede estar vacío",
+    "duplicateTodo": "Ya existe una tarea con este título",
+    "unauthorized": "No está autorizado para realizar esta acción",
+    "networkError": "Error de conexión. Por favor intente nuevamente"
+  },
+  "apiEndpoints": {
+    "login": "/api/auth/login",
+    "register": "/api/auth/register",
+    "logout": "/api/auth/logout",
+    "todos": "/api/todos",
+    "user": "/api/user"
+  }
+}

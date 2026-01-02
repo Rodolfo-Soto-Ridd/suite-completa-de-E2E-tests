@@ -1,0 +1,28 @@
+{
+  "name": "cypress-e2e-suite",
+  "version": "1.0.0",
+  "description": "Suite completa de E2E tests con Cypress para aplicación Todo List",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node server/app.js",
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "test:e2e": "cypress run --spec 'cypress/e2e/**/*.cy.js'",
+    "test:e2e:chrome": "cypress run --browser chrome",
+    "test:e2e:headed": "cypress run --headed",
+    "test:e2e:smoke": "cypress run --spec 'cypress/e2e/smoke/**/*.cy.js'",
+    "test:ci": "start-server-and-test dev http://localhost:3000 cypress:run"
+  },
+  "keywords": ["cypress", "e2e", "testing", "todo-list"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "cypress": "^13.6.2",
+    "cypress-file-upload": "^5.0.8",
+    "@cypress/code-coverage": "^3.12.18",
+    "start-server-and-test": "^2.0.3"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
